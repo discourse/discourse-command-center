@@ -7,8 +7,11 @@ type plain-language commands like `suspend bob 3 weeks`,
 command, shows a **plan** (an editable, pre-filled form), and only runs it once
 the admin confirms. Everything is re-resolved and re-authorized on the server.
 
-It is deterministic (no LLM): commands declare trigger words/aliases and typed
+At the moment it is deterministic (no LLM): commands declare trigger words/aliases and typed
 params, and a parser fills those params from what you type.
+
+<img width="1015" height="312" alt="image" src="https://github.com/user-attachments/assets/60bb44e9-216c-4ad8-bc01-8594a6fbcb15" />
+
 
 ## How it works
 
