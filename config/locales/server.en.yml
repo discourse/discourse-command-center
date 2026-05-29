@@ -1,0 +1,43 @@
+en:
+  command_center:
+    commands:
+      suspend_user:
+        title: "Suspend a user"
+        description: "Suspend a user so they can no longer log in, for a period of time."
+      silence_user:
+        title: "Silence a user"
+        description: "Silence a user so they can no longer post, for a period of time."
+      create_category:
+        title: "Create a category"
+        description: "Create a new category."
+      grant_admin:
+        title: "Grant admin"
+        description: "Grant a user the admin role (requires confirmation)."
+      impersonate:
+        title: "Impersonate a user"
+        description: "Sign in as another user to see the site as they do."
+      create_group:
+        title: "Create a group"
+        description: "Create a new group."
+    plans:
+      suspend_user: "Suspend @%{user} until %{until}."
+      silence_user: "Silence @%{user} until %{until}."
+      create_category: "Create a new category named “%{name}”."
+      grant_admin: "Open @%{user}’s admin page to grant the admin role (requires confirmation)."
+      impersonate: "Sign in as @%{user}. You can stop impersonating at any time."
+      create_group: "Create a new group named “%{name}”."
+    checks:
+      suspend_user:
+        already_suspended: "@%{user} is already suspended until %{until}."
+      silence_user:
+        already_silenced: "@%{user} is already silenced until %{until}."
+    params:
+      user: "User"
+      reason: "Reason"
+      suspend_until: "Suspend until"
+      silenced_till: "Silence until"
+      name: "Name"
+    errors:
+      not_allowed: "You are not allowed to do that."
+      unknown_command: "That command was not recognized."
+      execution_failed: "The command could not be completed."

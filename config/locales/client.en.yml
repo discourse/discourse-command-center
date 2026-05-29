@@ -1,0 +1,34 @@
+en:
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          discourse_command_center: "Command center"
+  js:
+    command_center:
+      title: "Admin command center"
+      subtitle: "What do you want to do?"
+      instructions: "Search admin, open a setting, or describe an action in plain language."
+      admin:
+        commands_nav: "Commands"
+        intro: "These are the commands you can run from the command center (Cmd/Ctrl + /). Type any of a command’s triggers to start it."
+        triggers: "Triggers"
+        params: "Parameters"
+      groups:
+        commands: "Commands"
+        user_quick_actions: "User quick actions"
+        search_results: "Search results"
+      params_detected: "Details detected — press Enter to review"
+      plan:
+        review_title: "Review and confirm"
+        confirm: "Confirm"
+        cancel: "Cancel"
+        back: "Back to search"
+        detected_from: "Detected from “%{token}”"
+        not_allowed: "You don’t have permission to run this command."
+        success: "Done."
+        failed: "Something went wrong."
+        choose: "Choose…"
+        close: "Close"
+        view: "View"
+        ambiguous: "Multiple matches — pick one."

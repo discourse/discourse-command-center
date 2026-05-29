@@ -1,0 +1,4 @@
+discourse_command_center:
+  command_center_enabled:
+    default: false
+    client: true
